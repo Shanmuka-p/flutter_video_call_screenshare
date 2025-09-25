@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883039246580",
+    "project_id": "flutter-video-call-screenshare",
+    "storage_bucket": "flutter-video-call-screenshare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883039246580:android:ff1ba411c5cbff7199a6a1",
+        "android_client_info": {
+          "package_name": "com.example.flutter_video_call_screenshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA54ZHUx0m-SjflmY6jrbrOB_-OssqB97U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
